@@ -1,0 +1,37 @@
+.kanban
+{
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+    margin-top: 20px;
+    overflow: visible; 
+    align-items: flex-start;
+}
+.column
+{
+    
+    flex: 1;
+    padding: 10px;
+    border-radius: 10px;
+    min-height: 300px;
+    border: 1px solid rgba(255,255,255,0.05);
+    transition: 0.2s;
+    overflow: visible; 
+    position: relative;
+}
+.column h3
+{
+    text-align: center;
+}
+.column > .task-card
+{
+    
+    margin: 5px 0;
+    padding: 10px;
+    border-radius: 6px;
+    cursor: grab;
+}
+.column > .task-card:hover
+{
+    background: #2a2a40;;
+}

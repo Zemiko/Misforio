@@ -1,0 +1,30 @@
+.auth-container
+{
+    max-width: 350px;
+    margin: 60px auto;
+    padding: 20px;
+    background: #1e293b;
+    border-radius: 10px;
+}
+
+.auth-container input
+{
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border: none;
+    border-radius: 5px;
+}
+.auth-container button
+{
+    width: 100%;
+    padding: 10px;
+    background: #3b82f6;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.auth-container button:hover
+{
+    background: #2563eb
+}
